@@ -1,6 +1,13 @@
 ──── [୨ৎ](https://github.com/mavakorolev) ────
 
-<img src="https://github.com/NNEIKOS/NNEIKOS/blob/main/lv_0_20261122101152.gif" width="400" alt="Descrição do GIF">
+<img src="https://github.com/NNEIKOS/NNEIKOS/blob/main/lv_0_20261122101152.gif" width="320" alt="Descrição do GIF">
+
+<img src="https://github.com/DELlVERER/DELlVERER/blob/main/Image_1796347934314_861.png" width="380" alt="Descrição do GIF">
+— By my bsf fuu ^3^/
+
+<p></p>
+<p></p>
+
 
 ⠀ᵗ᷒ᰰ. Pinteres[t](https://pin.it/2fwVy1CMj)
 

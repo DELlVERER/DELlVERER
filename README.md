@@ -4,6 +4,10 @@
 
 <img src="https://github.com/DELlVERER/DELlVERER/blob/main/Image_1796347934314_861.png" width="380" alt="Descrição do GIF">
 — By my bsf fuu ^3^/
+<p></p>
+
+<img src="https://github.com/DELlVERER/DELlVERER/blob/main/New_board_4.png" width="380" alt="Descrição do GIF">
+— By Tide!!! This is beautiful, thank you sm <33
 
 <p></p>
 <p></p>
